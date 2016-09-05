@@ -4,7 +4,7 @@ Klikamy "Add", w nowym oknie wypełniamy pola. W polu mail wpisujemy np. "uzytko
 Czat z użyciem kanałów gniazd i selektorów.
 Aplikacja składa się z:
 * **serwera** (klasa Server),  który rejestruje (loguje) i derejestruje (wylogowuje) klientów, odbiera wiadomości i rozsyła do zalogowanych klientów.
-* **Programu klienckiego **(klasa Client) z prostym GUI, które zapewnia:
+* **Programu klienckiego** (klasa Client) z prostym GUI, które zapewnia:
 logowanie do czatu, posyłanie wiadomości tekstowych (mała JTextArea) oraz widok wiadomości czatu (lista lub tabela lub duża JTextArea).
 * **klasy Main**, która uruchamia Server i dwóch przykładowych klientów (z metody main).
 
